@@ -14,7 +14,7 @@
     form.addEventListener('submit', function (e) { e.preventDefault(); });
     form.querySelector('button').addEventListener('click', function () {
       if (!form.reportValidity()) return;
-      form.querySelector('.form-status').textContent = 'Your request was not sent. Online requests open soon. For now, please call.';
+      form.querySelector('.form-status').textContent = 'Your request was not sent. Please call instead.';
       window.location.href = form.getAttribute('data-unconnected');
     });
   });
